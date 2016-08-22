@@ -25,5 +25,5 @@ Les plateformes et la map ont des vitesses différentes.
 
 ### Version 4 : amélioration possible
 
-Le terrain contient des bonus.
+Le terrain contient des bonus.  
 Le joueur possède un déplacement avec les flèches du clavier.
