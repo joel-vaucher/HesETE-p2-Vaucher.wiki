@@ -2,8 +2,8 @@
 
 ## Introduction
 
-Jeu de plateforme 2D (suite du p2 du 1er semestre), avec un autre langage (Java) et la librairie libGDX.  
-Le jeu est un monde avec un défilement automatique (scrolling), le personnage principal avance tout seul à la même vitesse que le scrolling mais il peut se téléporter avec un clic de souris.
+Jeu de plateforme 2D (une autre version du p2 du 1er semestre), avec le langage JAVA (à noter que le p2 du premier semestre était réalisé en Qt). La bibliothèque LibGDX va nous accompagner dans la réalisation de ce projet.  
+Dans la lignée des jeux du même type, il s'agira d'un personnage parcourant une plateforme semée d'embuches, le but étant d'éviter les différents pièges et aller le plus loin possible. A la différence de la version du 1er semestres, les déplacements se feront par clics de la souris, non plus par les touches directionnelles du clavier. Le personnage pourra franchir certains obstacles grace à une option de téléportation qui sera implémentée (option qui n'était pas présente dans la version une).
 
 ## Objectif
 
