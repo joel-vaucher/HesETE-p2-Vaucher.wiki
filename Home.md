@@ -2,7 +2,7 @@
 
 ## [Cahier des Charges](cahier_des_charges)
 
-## Planning  
+## [Planning](planning) 
 
-## Specification détaillé
+## [Spécification détaillé](specification_detaille)
 
