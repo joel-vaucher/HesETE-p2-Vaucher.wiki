@@ -17,6 +17,7 @@ Un clic de souris déplace le joueur.
 
 Les clics de souris ont un délai de récupération.  
 Les vitesses du joueur et de la map sont différentes.
+Ajout d'un écran de menu et affichage du score.
 
 ### Version 3 : finition
 
