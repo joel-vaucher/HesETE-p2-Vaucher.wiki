@@ -21,6 +21,7 @@ Les vitesses du joueur et de la map sont différentes.
 ### Version 3 : finition
 
 Le personnage attend l'écran s'il est trop loin.
+Les plateformes et la map ont des vitesses différentes.
 
 ### Version 4 : amélioration possible
 
