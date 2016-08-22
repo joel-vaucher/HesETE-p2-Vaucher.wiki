@@ -29,3 +29,5 @@ Le terrain contient des bonus.
 Le joueur possède un déplacement avec les flèches du clavier.
 
 ## [Planning](planning)
+
+## [Spécification détaillé](specification_detaille)
