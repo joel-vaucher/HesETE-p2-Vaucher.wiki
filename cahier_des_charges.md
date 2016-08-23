@@ -3,7 +3,7 @@
 ## Introduction
 
 Jeu de plateforme 2D (une autre version du p2 du 1er semestre), avec le langage JAVA (à noter que le p2 du premier semestre était réalisé en Qt). La bibliothèque LibGDX va nous accompagner dans la réalisation de ce projet.  
-Dans la lignée des jeux du même type, il s'agira d'un personnage parcourant une plateforme semée d'embuches, le but étant d'éviter les différents pièges et aller le plus loin possible. A la différence de la version du 1er semestres, les déplacements se feront par clics de la souris, non plus par les touches directionnelles du clavier. Le personnage pourra franchir certains obstacles grace à une option de téléportation qui sera implémentée (option qui n'était pas présente dans la version une).
+Dans la lignée des jeux du même type, il s'agira d'un personnage parcourant une plateforme semée d'embuches, le but étant d'éviter les différents pièges et aller le plus loin possible. A la différence de la version du 1er semestres, les déplacements se feront par clics de la souris, non plus par les touches directionnelles du clavier. Le personnage pourra franchir certains obstacles grace à une option de téléportation qui sera implémentée en priorité. Une autre option du personnage qui viendras en fin de projet sera le changement de gravité en appuyant sur la barre espace.
 
 ## Objectif
 
@@ -16,6 +16,7 @@ Un clic de souris déplace le joueur.
 ### Version 2 : amélioration
 
 Les clics de souris ont un délai de récupération.  
+Ajout du changement de gravité du joueur sur la barre espace.
 Les vitesses du joueur et de la map sont différentes.  
 Ajout d'un écran de menu et affichage du score.
 
