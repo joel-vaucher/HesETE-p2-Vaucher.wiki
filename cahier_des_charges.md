@@ -31,6 +31,18 @@ Le joueur possède un déplacement avec les flèches du clavier.
 
 ## Maquettes
 
+### Interface de jeu
+
+![Interface de jeu](https://github.com/joel-vaucher/HesETE-p2-Vaucher/blob/master/maquettes/maquette_gameplay.png)
+
+### Menu principal
+
+![Menu principal](https://github.com/joel-vaucher/HesETE-p2-Vaucher/blob/master/maquettes/maquette_menu.png)
+
+### Choix du niveau (optionnel)
+
+![Choix du niveau](https://github.com/joel-vaucher/HesETE-p2-Vaucher/blob/master/maquettes/maquette_levelsmenu.png)
+
 ## [Planning](planning)
 
 ## [Spécification détaillé](specification_detaille)
