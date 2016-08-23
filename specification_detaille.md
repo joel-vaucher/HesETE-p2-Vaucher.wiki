@@ -7,6 +7,8 @@ La map possède les terrains suivants :
 Sol horizontale (plateforme)
 Mur verticale (obstacle)
 
+Le joueur peut marcher sur le sol et meure instantanément s'il entre en contact avec le mur
+
 ## Déplacement
 
 Lors que le personnage n'est pas en collision avec un sol, il tombe.
