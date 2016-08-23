@@ -43,6 +43,6 @@ Le joueur possède un déplacement avec les flèches du clavier.
 
 ![Choix du niveau](https://github.com/joel-vaucher/HesETE-p2-Vaucher/blob/master/maquettes/maquette_levelsmenu.png)
 
-## [Planning](planning)
+## [Planning](https://github.com/joel-vaucher/HesETE-p2-Vaucher/blob/master/Planning.xlsx)
 
 ## [Spécification détaillé](specification_detaille)
