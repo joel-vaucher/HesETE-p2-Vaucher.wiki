@@ -2,7 +2,7 @@
 
 ## [Cahier des charges](cahier_des_charges)
 
-## [Planning](planning) 
+## [Planning](https://github.com/joel-vaucher/HesETE-p2-Vaucher/blob/master/Planning.xlsx) 
 
 ## [Spécification détaillé](specification_detaille)
 
