@@ -30,7 +30,7 @@ Le personne s'arrete si il dépasse les 3/4 de l'écran et recommence de courir 
 La téléportation est juste un changement de la position absolu du joueur. Cependant, le déplacement horizontale est également appliquer à l'écran.  
 Si le joueur clique sur un Sol ou un Mur, la téléportation ne se fait pas.
 
-### remarque
+### Amélioration possible
 
 Le temps de rechargement du saut pourrait dépendre de la distance du saut.
 
