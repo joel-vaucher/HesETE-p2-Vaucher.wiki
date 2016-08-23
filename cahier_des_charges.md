@@ -29,6 +29,10 @@ Les plateformes et la map ont des vitesses différentes.
 Le terrain contient des bonus.  
 Le joueur possède un déplacement avec les flèches du clavier.
 
+## Maquettes
+
+
+
 ## [Planning](planning)
 
 ## [Spécification détaillé](specification_detaille)
