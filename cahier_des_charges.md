@@ -36,6 +36,8 @@ Le joueur possède un déplacement avec les flèches du clavier.
 
 ![Interface de jeu](https://github.com/joel-vaucher/HesETE-p2-Vaucher/blob/master/maquettes/maquette_gameplay.png)
 
+**1)** Position initiale. **2)** Position choisie pour la téléportation.
+
 ### Menu principal
 
 ![Menu principal](https://github.com/joel-vaucher/HesETE-p2-Vaucher/blob/master/maquettes/maquette_menu.png)
