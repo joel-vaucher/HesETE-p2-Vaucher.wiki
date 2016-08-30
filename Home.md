@@ -6,3 +6,4 @@
 
 ## [Spécification détaillé](specification_detaille)
 
+## [Diagrammes UML](https://github.com/joel-vaucher/HesETE-p2-Vaucher/blob/master/Diagrammes.pdf)
